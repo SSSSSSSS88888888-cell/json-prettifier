@@ -1,0 +1,9 @@
+{
+  "name": "json-prettifier",
+  "version": "1.0.0",
+  "description": "JSONを整形(2/4スペース)、圧縮、構文検証。エラー位置を行・列で表示。",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
